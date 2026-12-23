@@ -1,0 +1,2 @@
+# Ignore large VSIX package (exceeds GitHub 100 MB file limit)
+Microsoft.VisualStudio.Services.VSIXPackage
